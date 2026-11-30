@@ -1,0 +1,6 @@
+{
+  "name": "StreamVault",
+  "description": "Universal video and audio downloader for Facebook, YouTube, TikTok, and web media with direct mobile storage and Android APK build support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
